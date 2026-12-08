@@ -6,8 +6,8 @@ app = Flask(__name__)
 
 @app.route('/')
 def hello():
-    secret = os.environ.get('MY_SECRET_MESSAGE', 'не задана')
-    return f"Приложение работает! Секрет: {secret}"
+    secret = os.environ.get('MY_SECRET_MESSAGE', 'РЅРµ Р·Р°РґР°РЅР°')
+    return f"РџСЂРёР»РѕР¶РµРЅРёРµ СЂР°Р±РѕС‚Р°РµС‚! РЎРµРєСЂРµС‚: {secret}"
 
 if __name__ == '__main__':
     port = int(os.environ.get('PORT', 5000))
